@@ -2,13 +2,13 @@
 
 A high-fidelity, monochromatic dashboard system built with **Next.js 15**, **Tailwind CSS 4**, and **shadcn/ui**. This project demonstrates a seamless flow from authentication to data visualization with a focus on minimalist aesthetics and premium user experience.
 
-## 🌑 Design Philosophy
+## Design Philosophy
 - **Strictly Monochromatic:** No colors are used except for pure black, pure white, and calculated gray scales.
 - **Premium Tactility:** Subtle noise textures and multi-layered shadows create a sense of depth.
 - **Micro-animations:** Powered by Framer Motion for staggered entry and smooth transitions.
 - **Typography-First:** Heavy emphasis on font weights and tracking (letter-spacing) for hierarchy.
 
-## 🛠 Tech Stack
+## Stack
 - **Framework:** Next.js 15 (App Router)
 - **Styling:** Tailwind CSS 4 + shadcn/ui
 - **State Management:** Redux Toolkit
@@ -16,7 +16,7 @@ A high-fidelity, monochromatic dashboard system built with **Next.js 15**, **Tai
 - **Charts:** Recharts (monochromatic config)
 - **Icons:** Lucide React
 
-## 🚀 Key Features
+## Key Features
 - **Auth Flow:** Minimalist Login and Sign Up pages with form validation simulations.
 - **Dashboard Overview:** "Bento-box" layout featuring:
     - **Performance Graph:** Animated Area Chart showing progress.
@@ -27,7 +27,7 @@ A high-fidelity, monochromatic dashboard system built with **Next.js 15**, **Tai
 - **Security Guard:** Higher-Order Component (HOC) to protect dashboard routes from unauthenticated access.
 - **Custom UI:** Custom scrollbars and noise overlays for a cohesive "analog" digital feel.
 
-## 📦 Getting Started
+## Getting Started
 
 1. **Install Dependencies:**
    ```bash
@@ -49,8 +49,8 @@ A high-fidelity, monochromatic dashboard system built with **Next.js 15**, **Tai
 - `src/components/ui`: Customized shadcn components.
 - `src/app/globals.css`: Core theme definitions (OKLCH color space).
 
-## 🧪 Credentials
+## Credentials
 Use any dummy email and password to bypass the login screen. The system will extract your name from the email provided for the profile view.
 
 ---
-*Built with precision using shadcn/ui and Next.js.*
+*Built cos i was bored*
