@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BW.CORE - Strict B&W shadcn/ui Demo
 
-## Getting Started
+A high-fidelity, monochromatic dashboard system built with **Next.js 15**, **Tailwind CSS 4**, and **shadcn/ui**. This project demonstrates a seamless flow from authentication to data visualization with a focus on minimalist aesthetics and premium user experience.
 
-First, run the development server:
+## 🌑 Design Philosophy
+- **Strictly Monochromatic:** No colors are used except for pure black, pure white, and calculated gray scales.
+- **Premium Tactility:** Subtle noise textures and multi-layered shadows create a sense of depth.
+- **Micro-animations:** Powered by Framer Motion for staggered entry and smooth transitions.
+- **Typography-First:** Heavy emphasis on font weights and tracking (letter-spacing) for hierarchy.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🛠 Tech Stack
+- **Framework:** Next.js 15 (App Router)
+- **Styling:** Tailwind CSS 4 + shadcn/ui
+- **State Management:** Redux Toolkit
+- **Animations:** Framer Motion
+- **Charts:** Recharts (monochromatic config)
+- **Icons:** Lucide React
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Key Features
+- **Auth Flow:** Minimalist Login and Sign Up pages with form validation simulations.
+- **Dashboard Overview:** "Bento-box" layout featuring:
+    - **Performance Graph:** Animated Area Chart showing progress.
+    - **Resource Distribution:** Bar charts and animated progress bars.
+    - **Live Stats:** Real-time indicator cards for revenue, users, and activity.
+    - **System Activity:** Data table with custom status badges.
+- **Redux Integration:** Global authentication state with persistence during sessions.
+- **Security Guard:** Higher-Order Component (HOC) to protect dashboard routes from unauthenticated access.
+- **Custom UI:** Custom scrollbars and noise overlays for a cohesive "analog" digital feel.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📦 Getting Started
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Install Dependencies:**
+   ```bash
+   npm install
+   ```
 
-## Learn More
+2. **Run Development Server:**
+   ```bash
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+3. **Access the Flow:**
+   Navigate to `http://localhost:3000`. You will be automatically redirected to the `/login` screen.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📂 Project Structure
+- `src/app/login`: Authentication entry.
+- `src/app/dashboard`: Main application layout and overview.
+- `src/lib/features/auth`: Redux slice for authentication logic.
+- `src/components/ui`: Customized shadcn components.
+- `src/app/globals.css`: Core theme definitions (OKLCH color space).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧪 Credentials
+Use any dummy email and password to bypass the login screen. The system will extract your name from the email provided for the profile view.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Built with precision using shadcn/ui and Next.js.*
